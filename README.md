@@ -112,7 +112,7 @@
 
 **29.** 🧒 [Russian for Kids](#-russian-for-kids) *(7)*
 
-**30.** 💼 [Specialized Russian](#-specialized-russian) *(1)*
+**30.** 💼 [Specialized Russian](#-specialized-russian) *(2)*
 
 **31.** 📝 [Blogs & Learning Guides](#-blogs--learning-guides) *(10)*
 
@@ -1240,6 +1240,7 @@
 | # | Resource | Description | Level |
 |:---:|----------|-------------|:-----:|
 | 1 | [Naked Science](https://naked-science.ru) | Russian popular science magazine [Free] | All |
+| 2 | [Yalla Russi](https://yallarussi.com) | Free Russian phrase reference for Arabic-speaking hotel and restaurant staff serving Russian guests - Cyrillic, Arabic meaning, pronunciation and audio [Free] | A1 |
 --- 🇷🇺 --- 🇷🇺 --- 🇷🇺 ---
 
 ## 📝 Blogs & Learning Guides
@@ -1325,9 +1326,9 @@
 | 27 | 💻 GitHub Repositories & NLP | 52 |
 | 28 | 🗣️ TTS & Speech Tools | 17 |
 | 29 | 🧒 Russian for Kids | 7 |
-| 30 | 💼 Specialized Russian | 1 |
+| 30 | 💼 Specialized Russian | 2 |
 | 31 | 📝 Blogs & Learning Guides | 10 |
-| | **TOTAL** | **739** |
+| | **TOTAL** | **740** |
 --- 🇷🇺 --- 🇷🇺 --- 🇷🇺 ---
 
 ## 🏷️ CEFR Level Guide
