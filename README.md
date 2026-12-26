@@ -9,13 +9,13 @@
 [![License: CC0](https://img.shields.io/badge/License-CC0-green.svg?style=flat-square)](https://creativecommons.org/publicdomain/zero/1.0/)
 [![GitHub stars](https://img.shields.io/github/stars/maruf009sultan/awesome-russian-language.svg?style=flat-square)](https://github.com/maruf009sultan/awesome-russian-language/stargazers)
 [![GitHub forks](https://img.shields.io/github/forks/maruf009sultan/awesome-russian-language.svg?style=flat-square)](https://github.com/maruf009sultan/awesome-russian-language/network/members)
-[![Resource Count](https://img.shields.io/badge/Resources-739%2B-blue.svg?style=flat-square)](#)
+[![Resource Count](https://img.shields.io/badge/Resources-740%2B-blue.svg?style=flat-square)](#)
 
 ![Free](https://img.shields.io/badge/Free-✓-success?style=flat-square) ![Beginner Friendly](https://img.shields.io/badge/Beginner-Friendly-blue?style=flat-square) ![Continuously Updated](https://img.shields.io/badge/Continuously-Updated-orange?style=flat-square)
 
 <br/>
 
-> *Добро пожаловать!* Welcome to a curated directory of **739+** resources for English speakers learning Russian — from beginner to advanced, from grammar to culture, from apps to literature.
+> *Добро пожаловать!* Welcome to a curated directory of **740+** resources for English speakers learning Russian — from beginner to advanced, from grammar to culture, from apps to literature.
 
 <br/>
 
@@ -92,7 +92,7 @@
 
 **19.** ⌨️ [Keyboards & Input](#-keyboards--input) *(14)*
 
-**20.** 🖊️ [Handwriting & Cursive](#-handwriting--cursive) *(2)*
+**20.** 🖊️ [Handwriting & Cursive](#-handwriting--cursive) *(3)*
 
 **21.** 🧪 [Proficiency Tests & Certification](#-proficiency-tests--certification) *(11)*
 
@@ -1001,6 +1001,7 @@
 |:---:|----------|-------------|:-----:|
 | 1 | [Russian Cursive + Practice Sheet](https://www.lingualift.com/blog/russian-cursive-writing-practice-sheet) | LingoLift's cursive guide with downloadable practice sheets [Free] | All |
 | 2 | [Russian for Everyone — Alphabet](http://www.russianforeveryone.com/RufeA/Lessons/Introduction/Alphabet/Alphabet.htm) | Free interactive alphabet course with sound and handwriting samples [Free] | A1 |
+| 3 | [Cyrillic Cursive Generator](https://cursivegenerator.work/cyrillic-cursive-generator/) | Cyrillic handwriting previews that turn a learner’s own Russian words into printable practice rows [Free] | A1 |
 --- 🇷🇺 --- 🇷🇺 --- 🇷🇺 ---
 
 ## 🧪 Proficiency Tests & Certification
@@ -1315,7 +1316,7 @@
 | 17 | 📖 Dictionaries & Translation | 33 |
 | 18 | ✍️ Writing & Grammar Tools | 4 |
 | 19 | ⌨️ Keyboards & Input | 14 |
-| 20 | 🖊️ Handwriting & Cursive | 2 |
+| 20 | 🖊️ Handwriting & Cursive | 3 |
 | 21 | 🧪 Proficiency Tests & Certification | 11 |
 | 22 | 🌐 Browser Extensions & Tools | 5 |
 | 23 | 🔤 Fonts & Typography | 9 |
@@ -1327,7 +1328,7 @@
 | 29 | 🧒 Russian for Kids | 7 |
 | 30 | 💼 Specialized Russian | 1 |
 | 31 | 📝 Blogs & Learning Guides | 10 |
-| | **TOTAL** | **739** |
+| | **TOTAL** | **740** |
 --- 🇷🇺 --- 🇷🇺 --- 🇷🇺 ---
 
 ## 🏷️ CEFR Level Guide
