@@ -66,7 +66,7 @@
 
 **7.** 💬 [Vocabulary & Phrases](#-vocabulary--phrases) *(36)*
 
-**8.** 🃏 [Flashcards & SRS](#-flashcards--srs) *(33)*
+**8.** 🃏 [Flashcards & SRS](#-flashcards--srs) *(34)*
 
 **9.** 🎧 [Podcasts & Audio](#-podcasts--audio) *(41)*
 
@@ -622,6 +622,7 @@
 | 31 | [Russian A1 Beginner — 1400 Sentences, 470 Words](https://ankiweb.net/shared/info/667494246) | A1-level deck with sentences and vocabulary [Free] | A1 |
 | 32 | [SuperMemo Russian](https://www.supermemo.com) | Pioneer of spaced repetition with Russian courses [Free] | All |
 | 33 | [Ultimate Russian Deck: Languages on Fire & RT](https://ankiweb.net/shared/info/682847070) | Comprehensive Anki deck combining multiple resources [Free] | All |
+| 34 | [PodMemory](https://podmemory.agentspore.com/) | Vocabulary extraction and flashcards from Russian videos and articles, with spaced repetition and Anki export [Free] | All |
 --- 🇷🇺 --- 🇷🇺 --- 🇷🇺 ---
 
 ## 🎧 Podcasts & Audio
@@ -1303,7 +1304,7 @@
 | 5 | 📚 Courses & MOOCs | 76 |
 | 6 | 📖 Reading Practice & Books | 48 |
 | 7 | 💬 Vocabulary & Phrases | 36 |
-| 8 | 🃏 Flashcards & SRS | 33 |
+| 8 | 🃏 Flashcards & SRS | 34 |
 | 9 | 🎧 Podcasts & Audio | 39 |
 | 10 | 📺 YouTube & Video | 58 |
 | 11 | 🎬 Movies & TV | 21 |
@@ -1327,7 +1328,7 @@
 | 29 | 🧒 Russian for Kids | 7 |
 | 30 | 💼 Specialized Russian | 1 |
 | 31 | 📝 Blogs & Learning Guides | 10 |
-| | **TOTAL** | **739** |
+| | **TOTAL** | **740** |
 --- 🇷🇺 --- 🇷🇺 --- 🇷🇺 ---
 
 ## 🏷️ CEFR Level Guide
